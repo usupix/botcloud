@@ -1,0 +1,326 @@
+:root {
+  --bg: #0c1115;
+  --panel: #141c21;
+  --line: #28353b;
+  --text: #f4f8fa;
+  --muted: #a7b6be;
+  --green: #59ebad;
+}
+@font-face { font-family: "Golos Text"; font-weight: 400 800; font-display: swap; src: url(golos-text-cyrillic.woff2) format("woff2"); unicode-range: U+0400-052F,U+2116; }
+@font-face { font-family: "Golos Text"; font-weight: 400 800; font-display: swap; src: url(golos-text-latin.woff2) format("woff2"); unicode-range: U+0000-03FF,U+2000-2115,U+2117-FFFF; }
+@font-face { font-family: "Manrope"; font-weight: 400 800; font-display: swap; src: url(manrope-cyrillic.woff2) format("woff2"); unicode-range: U+0400-052F,U+2116; }
+@font-face { font-family: "Manrope"; font-weight: 400 800; font-display: swap; src: url(manrope-latin.woff2) format("woff2"); unicode-range: U+0000-03FF,U+2000-2115,U+2117-FFFF; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.6 "Golos Text", Arial, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+svg { display: block; }
+.accent { color: var(--green); }
+.wrap { max-width: 1280px; width: 100%; margin: auto; padding: 0 24px; }
+.side-btn svg, .feature-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.btn { display: inline-flex; justify-content: center; align-items: center; gap: 10px; padding: 11px 20px; border: 1px solid transparent; border-radius: 10px; background: var(--green); color: var(--bg); font-weight: 600; white-space: nowrap; }
+.btn:hover { background: #8bf5c9; }
+.btn.outline, .btn.dark { background: transparent; border-color: #36464c; color: var(--text); }
+.btn.outline:hover, .btn.dark:hover { background: #20302f; }
+.btn.small { font-size: 13px; padding: 7px 12px; }
+/* Главная страница */
+.eyebrow { color: #9be4bf; font-size: 12px; font-weight: bold; letter-spacing: 1.3px; text-transform: uppercase; }
+.online-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--green); margin-right: 6px; box-shadow: 0 0 12px #28d48b80; }
+
+h2 { font-size: 29px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.5px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+.symbol { width: 36px; height: 36px; object-fit: contain; flex: none; }
+.plans, .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.plan, .feature, .panel, .sidebar, .auth { background: var(--panel); border: 1px solid var(--line); border-radius: 9px; }
+.plan h3, .feature h3 { font-size: 18px; margin: 0; }
+.specs { margin: 16px 0 0; }
+.specs div { display: flex; align-items: center; justify-content: space-between; gap: 8px; border-top: 1px solid var(--line); padding: 11px 0; }
+.specs span, .specs b { display: block; }
+.specs span { font-size: 12px; color: var(--muted); }
+.plan .btn { margin-top: auto; }
+
+.feature { padding: 24px; }
+.feature-icon { display: grid; place-items: center; width: 44px; height: 44px; background: #253e31; color: var(--green); border-radius: 9px; margin-bottom: 15px; }
+.feature p { color: var(--muted); margin: 7px 0 0; }
+.steps { margin-top: 20px; }
+.step { display: block; color: var(--green); font-size: 25px; font-weight: bold; margin-bottom: 10px; }
+footer { margin-top: 28px; padding: 24px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.foot { display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+.foot-brand { display: flex; align-items: center; gap: 8px; font-family: Manrope, Arial, sans-serif; letter-spacing: -0.8px; }
+.foot b { color: var(--text); font-size: 20px; }
+/* Вход и регистрация */
+.auth-wrap { display: grid; place-items: center; padding-top: 42px; padding-bottom: 42px; }
+.auth { width: 100%; max-width: 450px; padding: 34px; }
+.auth h1 { font-size: 29px; margin: 12px 0 6px; }
+label { display: block; font-size: 13px; font-weight: bold; margin: 17px 0 6px; }
+input, select { width: 100%; padding: 12px; border: 1px solid #36464c; border-radius: 6px; background: #0d1419; color: var(--text); color-scheme: dark; }
+input:focus, select:focus { outline: 1px solid var(--green); border-color: var(--green); }
+.auth > .btn.outline { margin-top: 0; }
+.auth .btn { width: 100%; margin-top: 22px; }
+.auth a { color: var(--green); }
+.note { color: var(--muted); font-size: 14px; background: #19241d; border: 1px solid var(--line); padding: 12px; border-radius: 6px; margin-top: 18px; }
+/* Личный кабинет */
+.dashboard { display: grid; grid-template-columns: 230px 1fr; align-content: start; gap: 24px; padding-top: 30px; min-height: 72vh; }
+.sidebar { padding: 12px; height: fit-content; }
+.sidebar h3 { margin: 10px 12px 18px; font-size: 15px; }
+.side-btn { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 12px; border: 0; border-radius: 5px; background: transparent; color: var(--muted); }
+.side-btn svg { width: 19px; height: 19px; }
+.side-btn:hover, .side-btn.active { color: var(--green); background: #253a2f; }
+.dash { min-width: 0; }
+.dash h1 { font-size: 32px; margin: 0; }
+.dash-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+.dash-head .sub { margin: 4px 0 0; }
+.panel { padding: 24px; margin-bottom: 16px; }
+.panel h2 { font-size: 21px; margin-bottom: 18px; }
+.botrow { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; border-top: 1px solid var(--line); padding: 15px 0; }
+.botmeta { flex: 1; min-width: 130px; overflow-wrap: anywhere; }
+.botmeta small { display: block; color: var(--muted); }
+.status { font-size: 12px; padding: 4px 10px; border-radius: 20px; background: #303a34; color: var(--muted); }
+.status.on { background: #244734; color: #82e9aa; }
+.empty { text-align: center; color: var(--muted); padding: 38px 12px; }
+.empty b { display: block; color: var(--text); font-size: 17px; margin-bottom: 6px; }
+.danger { color: #f28c8c !important; }
+.modalback { position: fixed; inset: 0; background: #000a; display: grid; place-items: center; padding: 20px; z-index: 20; }
+.modal { max-height: 90vh; overflow-y: auto; width: min(440px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 26px; }
+.modal .actions { margin-top: 22px; justify-content: flex-end; flex-wrap: wrap; }
+.log-box { background: #101713; color: #a7e8c1; padding: 14px; font: 13px/1.8 monospace; max-height: 230px; overflow: auto; overflow-wrap: anywhere; }
+.toast { position: fixed; bottom: 20px; right: 20px; background: #25382c; color: var(--text); padding: 12px 18px; border: 1px solid #438666; border-radius: 6px; z-index: 30; }
+[hidden] { display: none !important; }
+/* Мобильная версия */
+@media (max-width:950px){.dashboard{grid-template-columns:1fr}.sidebar{display:flex;flex-wrap:wrap}}
+@media (max-width: 950px) {
+  .sidebar h3 { display: none; }
+  .side-btn { width: auto; }
+}
+@media (max-width: 650px) {
+  
+  .dash-head { align-items: flex-start; }
+  .dash h1 { font-size: 25px; }
+  .panel, .auth { padding: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+
+h1, h2, h3, .brand, .price { font-family: Manrope, Arial, sans-serif; }
+
+.actions, .hero-actions, .nav, .navlinks, .brand, .login-link, .plan-controls, .plan-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.btn svg, .login-link svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Главное меню */
+header { border-bottom: 1px solid var(--line); }
+.nav { max-width: 1280px; margin: auto; padding: 18px 24px; justify-content: space-between; }
+.brand { font-size: 27px; font-weight: 800; letter-spacing: -1.3px; gap: 9px; }
+.brand img, .auth-logo { display: block; }
+.navlinks { gap: 32px; font-size: 15px; color: #b6c3ca; }
+.navlinks a:hover, .login-link:hover { color: var(--green); }
+.navlinks a[aria-current] { color: var(--green); }
+.nav .actions { gap: 24px; }
+.login-link { gap: 8px; }
+.nav .btn { padding: 9px 18px; font-size: 14px; }
+
+/* Первый экран */
+.hero {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  align-items: center;
+  padding: 16px 0 30px;
+  border-bottom: 1px solid var(--line);
+}
+.hero .eyebrow { color: var(--green); letter-spacing: 1.6px; font-weight: 500; }
+.hero h1 { font-size: clamp(36px, 4.65vw, 61px); line-height: 1.12; letter-spacing: -.038em; margin: 20px 0; font-weight: 800; }
+.hero p { max-width: 530px; font-size: 18px; line-height: 1.6; color: #b8c5cc; margin: 0 0 32px; }
+.hero .btn { padding: 14px 22px; }
+.hero-art {
+  position: relative;
+  background: radial-gradient(ellipse, #174239 0%, transparent 70%);
+}
+.bot-art { display: block; width: 100%; height: auto; }
+.float-logo {
+  position: absolute;
+  width: 13%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 26%;
+  border: 1px solid #425451;
+  background: linear-gradient(140deg, #31443f, #152026 80%);
+  box-shadow: 0 10px 24px #0005;
+}
+.float-logo img { width: 64%; height: 64%; }
+.f1 { left: 8%; top: 24%; transform: rotate(-10deg); }
+.f2 { right: 12%; top: 13%; transform: rotate(9deg); }
+.f3 { right: 7%; top: 52%; transform: rotate(8deg); }
+.f3 img { width: 58%; }
+
+/* Тарифы и разделы главной */
+.section { padding: 48px 0 20px; }
+.section h2 { font-size: 35px; font-weight: 800; letter-spacing: -.04em; }
+.plan-controls { justify-content: space-between; margin-bottom: 24px; }
+.selection { margin: 0; color: var(--muted); }
+.platforms { display: flex; padding: 5px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+.platform { display: flex; align-items: center; justify-content: center; gap: 9px; color: #c1ced5; background: transparent; padding: 10px 18px; border: 1px solid transparent; border-radius: 9px; }
+.platform b { font-size: 14px; font-weight: 500; }
+.platform:hover { background: #202b30; }
+.platform.active { color: var(--text); background: #1b3831; border-color: #3b8f70; }
+.platform .symbol { width: 24px; height: 24px; }
+.plans, .features { gap: 18px; }
+.plan, .feature { border-radius: 17px; padding: 26px; }
+.plan { display: flex; flex-direction: column; min-width: 0; }
+.plan.recommended { border-color: #43b98b; background: linear-gradient(#172b26, var(--panel) 55%); }
+.plan h3, .feature h3 { font-size: 21px; font-weight: 750; }
+.plan-label { margin-left: auto; color: var(--green); font-size: 12px; }
+.price { margin-top: 16px; font-size: 37px; font-weight: 800; letter-spacing: -.04em; }
+.price small { font: 400 14px "Golos Text", Arial, sans-serif; letter-spacing: 0; color: var(--muted); }
+.desc { font-size: 14px; min-height: 45px; color: var(--muted); margin: 4px 0; }
+.specs span { font-size: 14px; }
+.included { font-size: 14px; padding: 16px 0 22px; line-height: 1.9; }
+.included span { color: var(--green); margin-right: 6px; }
+.saving { display: flex; align-items: center; gap: 16px; margin: 24px 0 0; }
+.saving .feature-icon { margin: 0; flex: none; }
+.saving p { font-size: 14px; color: var(--muted); margin: 3px 0; }
+
+#support { padding-bottom: 48px; }
+
+/* На небольших экранах переносим ссылки на отдельную строку */
+@media (max-width: 960px) {
+  .nav { flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+  .navlinks { order: 3; width: 100%; justify-content: center; }
+  .plan, .feature { padding: 18px; }
+  .plan-label { font-size: 11px; }
+  .plan-title { flex-wrap: wrap; gap: 5px; }
+  .hero p { font-size: 16px; }
+  .hero .btn { padding: 12px; font-size: 14px; }
+  .hero .eyebrow { font-size: 11px; }
+  .platform { padding: 8px 12px; }
+}
+@media (max-width: 760px) {
+  .wrap, .nav { padding-left: 18px; padding-right: 18px; }
+  .nav { gap: 10px; }
+  .brand { font-size: 21px; gap: 6px; }
+  .brand img { width: 30px; height: 30px; }
+  .navlinks { justify-content: space-between; font-size: 13px; gap: 6px; }
+  .navlinks a { padding: 6px 0; }
+  .nav .btn { font-size: 13px; padding: 8px 12px; }
+  .nav .actions { gap: 12px; font-size: 13px; }
+  .login-link svg { display: none; }
+  .hero { grid-template-columns: 1fr; text-align: center; padding: 36px 0 14px; }
+  .hero h1 { font-size: clamp(30px, 9.3vw, 48px); margin: 15px 0; }
+  .hero p { margin: 0 auto 22px; font-size: 15px; }
+  .hero-actions { justify-content: center; gap: 8px; }
+  .hero .btn { gap: 6px; }
+  .hero-art { width: 100%; max-width: 390px; margin: 10px auto 0; }
+  .section { padding-top: 30px; }
+  .section h2 { font-size: 28px; }
+  .plan-controls { display: block; margin-bottom: 16px; }
+  .platforms { margin-top: 16px; }
+  .platform { flex: 1; padding: 9px 2px; gap: 6px; }
+  .platform b { font-size: 13px; }
+  .platform .symbol { width: 20px; height: 20px; }
+  .plans, .features { grid-template-columns: 1fr; gap: 14px; }
+  .plan, .feature { padding: 22px; }
+  .desc { min-height: 0; }
+  .dash-head { flex-wrap: wrap; }
+}
+@media (max-width: 380px) {
+  .wrap, .nav { padding-left: 12px; padding-right: 12px; }
+  .brand { font-size: 18px; }
+  .nav .btn { font-size: 12px; padding: 8px; }
+  .navlinks, .platform b { font-size: 12px; }
+  .hero .btn { font-size: 13px; padding: 12px 10px; }
+  .hero .btn svg { display: none; }
+  .foot { gap: 10px; font-size: 12px; }
+  .foot b { font-size: 16px; }
+}
+
+/* Сводка по тарифу и местам для ботов */
+.panel.plan-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+  padding: 26px;
+  background: linear-gradient(110deg, #162e29, var(--panel) 70%);
+  border-color: #305047;
+}
+.panel.plan-summary h2 { font-size: 19px; margin: 0; }
+.plan-summary p, .monthly small, .counts { color: var(--muted); font: 400 14px/1.5 "Golos Text", Arial, sans-serif; }
+.plan-summary p { margin: 10px 0 0; }
+.plan-summary.no-plan { grid-template-columns: 1fr auto; }
+.summary-line, .bot-actions { display: flex; gap: 8px; align-items: center; }
+.summary-line { justify-content: space-between; flex-wrap: wrap; }
+.change-plan { color: var(--green); font-size: 14px; padding: 4px 0; background: none; border: 0; }
+.change-plan:hover { text-decoration: underline; }
+.monthly { margin-top: 8px; font: 800 32px Manrope, Arial, sans-serif; }
+.capacity { border-left: 1px solid #30403f; padding-left: 30px; }
+.capacity b { color: var(--text); font-weight: 600; }
+.slots { display: flex; gap: 6px; margin: 14px 0 8px; }
+.slots span { flex: 1; background: #334449; height: 8px; border-radius: 4px; }
+.slots .used { background: var(--green); }
+.counts b { margin-left: 3px; }
+.plan-option {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  text-align: left;
+}
+.plan-option small { width: 100%; color: var(--muted); }
+.plan-option strong { color: var(--green); }
+.plan-option:enabled:hover { border-color: var(--green); }
+.plan-option:disabled { background: transparent; color: var(--muted); cursor: default; }
+.plan-option:disabled strong { color: inherit; }
+.projects .botrow:last-child { padding-bottom: 0; }
+.projects .empty img { margin-bottom: 8px; }
+@media (max-width: 1050px) {
+  .panel.plan-summary { padding: 20px; gap: 18px; }
+  .capacity { padding-left: 18px; }
+}
+@media (max-width: 720px) {
+  .panel.plan-summary { grid-template-columns: 1fr; }
+  .capacity { border: 0; border-top: 1px solid var(--line); padding: 16px 0 0; }
+  .bot-actions { width: 100%; }
+  .bot-actions .btn { flex: 1; padding-inline: 5px; }
+  .dashboard .botmeta { min-width: 76px; }
+  .dashboard .sidebar { padding: 5px; justify-content: space-between; }
+  .dashboard .side-btn { padding: 10px 8px; font-size: 14px; gap: 6px; }
+  .dashboard .dash-head { margin-bottom: 16px; align-items: center; }
+  .dash-head .btn { padding: 10px 12px; font-size: 14px; }
+}
+@media (max-width: 440px) {
+  .dashboard .side-btn svg { display: none; }
+  .dashboard .side-btn { font-size: 13px; }
+  .dashboard .panel { padding: 16px; }
+  .panel.plan-summary h2 { font-size: 17px; }
+  .dashboard .botrow { gap: 7px; }
+  .dashboard .botrow .symbol { width: 28px; height: 28px; }
+  .status { padding: 4px 7px; }
+  .modal { padding: 18px; }
+  .plan-option { padding: 10px; font-size: 14px; }
+}

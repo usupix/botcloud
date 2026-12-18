@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>BotCloud</title>
+  <defs>
+    <linearGradient id="mint" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#98ffda"/>
+      <stop offset="1" stop-color="#31d598"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="33" fill="url(#mint)"/>
+  <g fill="#0c1a21">
+    <rect x="60" y="23" width="8" height="20" rx="4"/>
+    <circle cx="64" cy="23" r="8"/>
+    <rect x="9" y="58" width="110" height="27" rx="10"/>
+  </g>
+  <rect x="17" y="36" width="94" height="70" rx="30" fill="#effffb"/>
+  <rect x="25" y="45" width="78" height="51" rx="23" fill="#0c1a21"/>
+  <g stroke="#62f6b9" stroke-linecap="round" fill="none">
+    <path d="M45 63v10m38-10v10" stroke-width="9"/>
+    <path d="M57 77q7 8 14 0" stroke-width="4.5"/>
+  </g>
+</svg>

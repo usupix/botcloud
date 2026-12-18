@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263f30"/><stop offset="1" stop-color="#141f1a"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop stop-color="#35e08c" stop-opacity=".4"/><stop offset="1" stop-color="#35e08c" stop-opacity="0"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#b9dcc9"/></linearGradient>
+<linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e4fff0"/><stop offset=".5" stop-color="#7af0ac"/><stop offset="1" stop-color="#1eae66" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="300" height="100" fill="url(#bg)"/>
+<circle cx="214" cy="32" r="82" fill="url(#glow)"/>
+<circle cx="152" cy="50" r="44" fill="none" stroke="#4d7a62" stroke-width="1.4" stroke-dasharray="3 7" opacity=".55"/>
+<path d="M58 88C88 86 110 78 128 66" fill="none" stroke="#4d7a62" stroke-width="1.6" stroke-dasharray="3 7" opacity=".8"/>
+<g stroke="#7af0ac" stroke-width="2.2" stroke-linecap="round" opacity=".32" fill="none"><path d="M84 72 102 64"/><path d="M72 58 88 52"/><path d="M98 84 118 74"/></g>
+<g transform="translate(160 46) rotate(38)">
+  <path d="M0-32C12-20 14-4 10 14H-10C-14-4-12-20 0-32Z" fill="url(#body)"/>
+  <path d="M0-32C6-25 9-18 10-10H-10C-9-18-6-25 0-32Z" fill="#35d98c"/>
+  <circle cy="-2" r="6.5" fill="#12392a" stroke="#7af0ac" stroke-width="2"/>
+  <circle cx="-2" cy="-4" r="1.8" fill="#baffd5"/>
+  <path d="M-10 4-22 22-10 18Z" fill="#1a9d63"/>
+  <path d="M10 4 22 22 10 18Z" fill="#0f7a4c"/>
+  <path d="M-7 14C-6 28 6 28 7 14 2 19-2 19-7 14Z" fill="url(#flame)"/>
+</g>
+<g fill="#9ff5c2"><circle cx="60" cy="24" r="1.8" opacity=".7"/><circle cx="92" cy="40" r="1.4" opacity=".55"/><circle cx="258" cy="78" r="1.6" opacity=".6"/><circle cx="236" cy="84" r="1.2" opacity=".5"/></g>
+<path d="M80 26l1.6 4.4L86 32l-4.4 1.6L80 38l-1.6-4.4L74 32l4.4-1.6z" fill="#7af0ac" opacity=".7"/>
+<path d="M232 12l1.2 3.3 3.3 1.2-3.3 1.2-1.2 3.3-1.2-3.3-3.3-1.2 3.3-1.2z" fill="#baffd5" opacity=".65"/>
+</svg>

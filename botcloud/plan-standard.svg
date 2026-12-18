@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22392c"/><stop offset="1" stop-color="#141f1a"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop stop-color="#35e08c" stop-opacity=".36"/><stop offset="1" stop-color="#35e08c" stop-opacity="0"/></radialGradient>
+<linearGradient id="cld" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#eaf9f0"/><stop offset="1" stop-color="#a5d4ba"/></linearGradient>
+<linearGradient id="srv" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a0f4bd"/><stop offset="1" stop-color="#17b970"/></linearGradient>
+</defs>
+<rect width="300" height="100" fill="url(#bg)"/>
+<circle cx="232" cy="30" r="80" fill="url(#glow)"/>
+<ellipse cx="150" cy="56" rx="94" ry="26" fill="none" stroke="#4d7a62" stroke-width="1.4" stroke-dasharray="3 7" opacity=".75"/>
+<g>
+  <path d="M150 50 194 70 150 90 106 70Z" fill="url(#srv)"/>
+  <path d="M106 70v8l44 20v-8Z" fill="#1ba96b"/>
+  <path d="M150 90v8l44-20v-8Z" fill="#0f7544"/>
+  <path d="M112 76 138 88" stroke="#b0e8ca" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <circle cx="178" cy="79" r="2.8" fill="#baffd5"/>
+  <circle cx="178" cy="79" r="6" fill="#7af0ac" opacity=".25"/>
+</g>
+<g transform="translate(150 8) scale(0.62) translate(-217 -40)">
+  <path d="M162 118C146 118 140 106 142 94C144 78 160 68 176 70C178 52 196 40 218 40C240 40 258 54 262 72C280 70 294 82 293 98C292 111 281 118 266 118Z" fill="url(#cld)" stroke="#b6dcc8" stroke-width="1.6"/>
+  <path d="M224 66l-13 21h10l-4 17 15-23h-10z" fill="#18a365"/>
+</g>
+<g fill="#9ff5c2"><circle cx="56" cy="30" r="1.8" opacity=".7"/><circle cx="82" cy="82" r="1.4" opacity=".5"/><circle cx="262" cy="74" r="1.6" opacity=".6"/></g>
+<path d="M70 62l1.4 3.8L75 67.2l-3.6 1.4L70 72.4l-1.4-3.8L65 67.2l3.6-1.4z" fill="#7af0ac" opacity=".7"/>
+<path d="M238 16l1.2 3.3 3.3 1.2-3.3 1.2-1.2 3.3-1.2-3.3-3.3-1.2 3.3-1.2z" fill="#baffd5" opacity=".65"/>
+</svg>
