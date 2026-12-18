@@ -28,7 +28,7 @@ svg { display: block; }
 .btn.outline, .btn.dark { background: transparent; border-color: #36464c; color: var(--text); }
 .btn.outline:hover, .btn.dark:hover { background: #20302f; }
 .btn.small { font-size: 13px; padding: 7px 12px; }
-/* Главная страница */
+
 .eyebrow { color: #9be4bf; font-size: 12px; font-weight: bold; letter-spacing: 1.3px; text-transform: uppercase; }
 .online-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--green); margin-right: 6px; box-shadow: 0 0 12px #28d48b80; }
 
@@ -53,7 +53,7 @@ footer { margin-top: 28px; padding: 24px 0; border-top: 1px solid var(--line); c
 .foot { display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
 .foot-brand { display: flex; align-items: center; gap: 8px; font-family: Manrope, Arial, sans-serif; letter-spacing: -0.8px; }
 .foot b { color: var(--text); font-size: 20px; }
-/* Вход и регистрация */
+
 .auth-wrap { display: grid; place-items: center; padding-top: 42px; padding-bottom: 42px; }
 .auth { width: 100%; max-width: 450px; padding: 34px; }
 .auth h1 { font-size: 29px; margin: 12px 0 6px; }
@@ -64,7 +64,7 @@ input:focus, select:focus { outline: 1px solid var(--green); border-color: var(-
 .auth .btn { width: 100%; margin-top: 22px; }
 .auth a { color: var(--green); }
 .note { color: var(--muted); font-size: 14px; background: #19241d; border: 1px solid var(--line); padding: 12px; border-radius: 6px; margin-top: 18px; }
-/* Личный кабинет */
+
 .dashboard { display: grid; grid-template-columns: 230px 1fr; align-content: start; gap: 24px; padding-top: 30px; min-height: 72vh; }
 .sidebar { padding: 12px; height: fit-content; }
 .sidebar h3 { margin: 10px 12px 18px; font-size: 15px; }
@@ -91,7 +91,7 @@ input:focus, select:focus { outline: 1px solid var(--green); border-color: var(-
 .log-box { background: #101713; color: #a7e8c1; padding: 14px; font: 13px/1.8 monospace; max-height: 230px; overflow: auto; overflow-wrap: anywhere; }
 .toast { position: fixed; bottom: 20px; right: 20px; background: #25382c; color: var(--text); padding: 12px 18px; border: 1px solid #438666; border-radius: 6px; z-index: 30; }
 [hidden] { display: none !important; }
-/* Мобильная версия */
+
 @media (max-width:950px){.dashboard{grid-template-columns:1fr}.sidebar{display:flex;flex-wrap:wrap}}
 @media (max-width: 950px) {
   .sidebar h3 { display: none; }
@@ -125,7 +125,7 @@ h1, h2, h3, .brand, .price { font-family: Manrope, Arial, sans-serif; }
   stroke-linejoin: round;
 }
 
-/* Главное меню */
+
 header { border-bottom: 1px solid var(--line); }
 .nav { max-width: 1280px; margin: auto; padding: 18px 24px; justify-content: space-between; }
 .brand { font-size: 27px; font-weight: 800; letter-spacing: -1.3px; gap: 9px; }
@@ -137,7 +137,7 @@ header { border-bottom: 1px solid var(--line); }
 .login-link { gap: 8px; }
 .nav .btn { padding: 9px 18px; font-size: 14px; }
 
-/* Первый экран */
+
 .hero {
   display: grid;
   grid-template-columns: 1.08fr 1fr;
@@ -171,7 +171,7 @@ header { border-bottom: 1px solid var(--line); }
 .f3 { right: 7%; top: 52%; transform: rotate(8deg); }
 .f3 img { width: 58%; }
 
-/* Тарифы и разделы главной */
+
 .section { padding: 48px 0 20px; }
 .section h2 { font-size: 35px; font-weight: 800; letter-spacing: -.04em; }
 .plan-controls { justify-content: space-between; margin-bottom: 24px; }
@@ -200,7 +200,7 @@ header { border-bottom: 1px solid var(--line); }
 
 #support { padding-bottom: 48px; }
 
-/* На небольших экранах переносим ссылки на отдельную строку */
+
 @media (max-width: 960px) {
   .nav { flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
   .navlinks { order: 3; width: 100%; justify-content: center; }
@@ -251,7 +251,7 @@ header { border-bottom: 1px solid var(--line); }
   .foot b { font-size: 16px; }
 }
 
-/* Сводка по тарифу и местам для ботов */
+
 .panel.plan-summary {
   display: grid;
   grid-template-columns: 1fr 1fr;

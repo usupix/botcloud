@@ -1,4 +1,4 @@
-/* Форма проекта */
+
 .modal:has(#project-form) { width: min(590px, 100%); }
 .project-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
 .project-grid select { font-weight: normal; font-size: 15px; }
@@ -38,7 +38,7 @@
 #project-form.busy { pointer-events: none; opacity: .8; }
 body:has(.modalback:not([hidden])) { overflow: hidden; }
 #project-form select { padding: 11px 8px; }
-/* Проекты */
+
 .projects.panel { background: transparent; padding: 0; border: 0; margin-top: 28px; }
 .projects.panel h2 { margin: 0 0 15px; }
 .bot-project, .projects .empty { border: 1px solid var(--line); background: var(--panel); border-radius: 16px; }
