@@ -3,28 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Регистрация — BotCloud</title>
-    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64" />
-    <link rel="icon" href="favicon.png" type="image/png" sizes="96x96" />
-    <link rel="icon" href="avatar.svg" type="image/svg+xml" sizes="any" />
-    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <title>Вход — BotCloud</title>
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48 64x64" />
+    <link rel="icon" href="../favicon.png" type="image/png" sizes="96x96" />
+    <link rel="icon" href="../avatar.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
     <meta property="og:site_name" content="BotCloud" />
-    <meta property="og:title" content="Регистрация — BotCloud" />
+    <meta property="og:title" content="Вход — BotCloud" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://botcloud.mooo.com/register.html" />
+    <meta property="og:url" content="https://botcloud.mooo.com/html/login.html" />
     <meta property="og:image" content="https://botcloud.mooo.com/avatar.png" />
     <meta property="og:image:width" content="512" />
     <meta property="og:image:height" content="512" />
     <meta property="og:image:alt" content="Робот BotCloud" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:image" content="https://botcloud.mooo.com/avatar.png" />
-    <link rel="stylesheet" href="style.css?v=bc3" />
+    <link rel="stylesheet" href="../css/style.css?v=bc3" />
   </head>
   <body>
     <header class="site-header">
       <nav class="nav" aria-label="Главное меню">
         <a class="brand" href="index.html" aria-label="BotCloud, главная">
-          <img src="avatar.svg" width="38" height="38" alt="" />
+          <img src="../avatar.svg" width="38" height="38" alt="" />
           <span>
             botcloud<span class="accent">.</span>
           </span>
@@ -48,12 +48,10 @@
     </header>
     <main class="wrap auth-wrap">
       <section class="auth">
-        <img class="auth-logo" src="avatar.svg" width="50" height="50" alt="BotCloud" />
-        <h1>Создать аккаунт</h1>
-        <p class="sub">Начните управлять ботами в облаке.</p>
+        <img class="auth-logo" src="../avatar.svg" width="50" height="50" alt="BotCloud" />
+        <h1>Войти в кабинет</h1>
+        <p class="sub">Продолжите работу со своими проектами.</p>
         <form id="auth-form">
-          <label for="name">Имя</label>
-          <input id="name" name="name" placeholder="Ваше имя" required maxlength="60" />
           <label for="email">Электронная почта</label>
           <input id="email" type="email" name="email" placeholder="name@example.com" required />
           <label for="password">Пароль</label>
@@ -65,11 +63,11 @@
             minlength="6"
             required
           />
-          <button class="btn" type="submit">Зарегистрироваться</button>
+          <button class="btn" type="submit">Войти</button>
         </form>
         <p>
-          Уже есть аккаунт?
-          <a href="login.html">Войти</a>
+          Нет аккаунта?
+          <a href="register.html">Зарегистрироваться</a>
         </p>
         <button class="btn outline" type="button" onclick="demoLogin()">Войти как гость</button>
       </section>
@@ -77,7 +75,7 @@
     <footer>
       <div class="wrap foot">
         <a class="foot-brand" href="index.html">
-          <img src="avatar.svg" width="27" height="27" alt="" />
+          <img src="../avatar.svg" width="27" height="27" alt="" />
           <b>botcloud<span class="accent">.</span></b>
         </a>
         <span>© 2026 BotCloud</span>
@@ -86,6 +84,6 @@
     </footer>
     <div id="overlay" hidden></div>
     <div id="toast" class="toast" hidden></div>
-    <script src="script.js?v=bc3"></script>
+    <script src="../script.js?v=bc3"></script>
   </body>
 </html>

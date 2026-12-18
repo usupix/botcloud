@@ -21,6 +21,9 @@ server {
     root /var/www/botcloud;
     index index.html;
     include /etc/nginx/snippets/botcloud-pres.conf;
+    location = / { return 302 /html/index.html$is_args$args; }
+    location ~ ^/(index|login|register|dashboard)\.html$ { return 302 /html/$1.html$is_args$args; }
+    location ~ ^/(style|bot-tools)\.css$ { return 302 /css/$1.css$is_args$args; }
     location / { try_files $uri $uri/ =404; }
     location ~ /\. { deny all; }
 }

@@ -1,8 +1,8 @@
 // Мессенджеры и тарифы
 const platforms = [
-  { name: 'Telegram', logo: 'tg.svg' },
-  { name: 'MAX', logo: 'max.svg' },
-  { name: 'Discord', logo: 'dc.svg' },
+  { name: 'Telegram', logo: '../tg.svg' },
+  { name: 'MAX', logo: '../max.svg' },
+  { name: 'Discord', logo: '../dc.svg' },
 ];
 const plans = [
   {
@@ -255,7 +255,7 @@ function renderDashboard() {
     content.innerHTML = `
       <div class="dash-head"><h1>Профиль</h1></div>
       <div class="panel">
-        <img src="avatar.svg" width="52" height="52" alt="BotCloud">
+        <img src="../avatar.svg" width="52" height="52" alt="BotCloud">
         <h2>Данные аккаунта</h2>
         <label>Имя</label><p>${esc(account.name)}</p>
         <label>Почта</label><p>${account.email === 'demo@example.com' ? 'Не указана' : esc(account.email)}</p>
@@ -273,7 +273,7 @@ function renderDashboard() {
       <h2>Ваши проекты</h2>
       ${bots.length ? bots.map(botRow).join('') : `
         <div class="empty">
-          <img src="avatar.svg" width="48" height="48" alt="">
+          <img src="../avatar.svg" width="48" height="48" alt="">
           <b>Здесь появятся ваши боты</b>
           ${plan === null ? 'После выбора тарифа можно создать проект.' : 'Нажмите «Создать бота», чтобы добавить первый проект.'}
         </div>`}
